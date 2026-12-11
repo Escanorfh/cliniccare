@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.cliniccare.controller.LoginController"
+            stylesheets="@/css/cliniccare.css"
+            prefWidth="900" prefHeight="600">
+
+    <AnchorPane styleClass="main-pane" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <VBox alignment="CENTER" spacing="20" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+            <VBox fx:id="loginCard" styleClass="login-card" alignment="CENTER" spacing="25" prefWidth="380" prefHeight="420">
+                <padding>
+                    <Insets top="40" right="40" bottom="40" left="40"/>
+                </padding>
+
+                <Label text="ClinicCare" styleClass="login-title">
+                    <font>
+                        <Font name="Segoe UI" size="28"/>
+                    </font>
+                </Label>
+
+                <Label text="تسجيل الدخول لنظام إدارة العيادات" styleClass="login-subtitle"/>
+
+                <Label text="اسم المستخدم" styleClass="field-label"/>
+                <TextField fx:id="usernameField" prefHeight="40" promptText="أدخل اسم المستخدم"/>
+
+                <Label text="كلمة المرور" styleClass="field-label"/>
+                <PasswordField fx:id="passwordField" prefHeight="40" promptText="أدخل كلمة المرور"/>
+
+                <Label fx:id="errorLabel" styleClass="error-label" visible="false"/>
+
+                <Button fx:id="loginButton" text="تسجيل الدخول" styleClass="login-button" prefHeight="45" onAction="#handleLogin"/>
+            </VBox>
+        </VBox>
+    </AnchorPane>
+</AnchorPane>

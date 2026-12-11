@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.AppointmentController" spacing="10" styleClass="root">
+    <Label text="إدارة المواعيد" styleClass="title"/>
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="بحث عن موعد..." />
+        <Button text="حجز موعد جديد" onAction="#handleAddAppointment" />
+    </HBox>
+    <TableView fx:id="appointmentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="patientColumn" text="اسم المريض" />
+            <TableColumn fx:id="doctorColumn" text="اسم الطبيب" />
+            <TableColumn fx:id="dateColumn" text="تاريخ الموعد" />
+            <TableColumn fx:id="durationColumn" text="المدة (دقيقة)" />
+            <TableColumn fx:id="statusColumn" text="الحالة" />
+        </columns>
+    </TableView>
+</VBox>

@@ -1,0 +1,196 @@
+/* ClinicCare CSS — Arabic RTL Theme */
+.root {
+    -fx-font-family: "Segoe UI", "Tahoma", "Arial";
+    -fx-base: #0f172a;
+    -fx-background: #0f172a;
+    -fx-control-inner-background: #1e293b;
+    -fx-text-base-color: #f1f5f9;
+    -fx-accent: #0ea5e9;
+    -fx-focus-color: #0ea5e9;
+}
+
+* {
+    -fx-direction: rtl;
+}
+
+.main-pane {
+    -fx-background-color: #0f172a;
+}
+
+.login-card {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 6);
+}
+
+.login-title {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: right;
+}
+
+.login-subtitle {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 14px;
+    -fx-text-alignment: right;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: #f1f5f9;
+    -fx-prompt-text-fill: #64748b;
+    -fx-background-radius: 6;
+    -fx-border-color: #334155;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #0ea5e9;
+    -fx-border-width: 1.5;
+}
+
+.login-button {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER;
+}
+
+.login-button:hover {
+    -fx-background-color: #38bdf8;
+}
+
+.error-label {
+    -fx-text-fill: #ef4444;
+    -fx-font-size: 12px;
+    -fx-text-alignment: right;
+}
+
+.sidebar {
+    -fx-background-color: #1e293b;
+    -fx-pref-width: 240;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-padding: 12 20 12 20;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #334155;
+    -fx-text-fill: #f1f5f9;
+}
+
+.sidebar-button:selected {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: #ffffff;
+}
+
+.sidebar-title {
+    -fx-text-fill: #0ea5e9;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: right;
+    -fx-padding: 20 20 20 20;
+}
+
+.top-bar {
+    -fx-background-color: #1e293b;
+    -fx-pref-height: 60;
+}
+
+.top-bar-label {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.user-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.content-area {
+    -fx-background-color: #0f172a;
+}
+
+.table-view {
+    -fx-background-color: #1e293b;
+    -fx-table-cell-border-color: #334155;
+    -fx-text-fill: #f1f5f9;
+}
+
+.table-view .column-header {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #94a3b8;
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.table-view .cell {
+    -fx-alignment: CENTER_RIGHT;
+    -fx-text-fill: #f1f5f9;
+}
+
+.action-button {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 12px;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-padding: 6 12 6 12;
+}
+
+.action-button:hover {
+    -fx-background-color: #38bdf8;
+}
+
+.danger-button {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 12px;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-padding: 6 12 6 12;
+}
+
+.danger-button:hover {
+    -fx-background-color: #f87171;
+}
+
+.field-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-text-alignment: right;
+}
+
+.section-title {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: right;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}

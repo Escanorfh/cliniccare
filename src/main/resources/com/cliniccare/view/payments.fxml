@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.PaymentController" spacing="10" styleClass="root">
+    <Label text="إدارة المدفوعات" styleClass="title"/>
+    <HBox spacing="10">
+        <Button text="إضافة دفعة جديدة" onAction="#handleAddPayment" />
+    </HBox>
+    <TableView fx:id="paymentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="visitIdColumn" text="رقم زيارة" />
+            <TableColumn fx:id="amountColumn" text="المبلغ المدفوع" />
+            <TableColumn fx:id="methodColumn" text="طريقة الدفع" />
+            <TableColumn fx:id="dateColumn" text="تاريخ الدفع" />
+        </columns>
+    </TableView>
+</VBox>

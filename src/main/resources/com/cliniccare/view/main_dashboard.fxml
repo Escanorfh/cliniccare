@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.cliniccare.controller.MainDashboardController"
+            stylesheets="@/css/cliniccare.css">
+
+    <left>
+        <VBox fx:id="sidebar" styleClass="sidebar">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+            <Label text="ClinicCare" styleClass="sidebar-title">
+                <font>
+                    <Font name="Segoe UI" size="20"/>
+                </font>
+            </Label>
+            <Button fx:id="btnDashboard" text="لوحة التحكم" styleClass="sidebar-button" onAction="#handleDashboard"/>
+            <Button fx:id="btnPatients" text="المرضى" styleClass="sidebar-button" onAction="#handlePatients"/>
+            <Button fx:id="btnDoctors" text="الأطباء" styleClass="sidebar-button" onAction="#handleDoctors"/>
+            <Button fx:id="btnAppointments" text="المواعيد" styleClass="sidebar-button" onAction="#handleAppointments"/>
+            <Button fx:id="btnVisits" text="الزيارات" styleClass="sidebar-button" onAction="#handleVisits"/>
+            <Button fx:id="btnPayments" text="المدفوعات" styleClass="sidebar-button" onAction="#handlePayments"/>
+            <VBox spacing="10" VBox.vgrow="ALWAYS"/>
+            <Button fx:id="btnLogout" text="تسجيل الخروج" styleClass="sidebar-button" onAction="#handleLogout"/>
+        </VBox>
+    </left>
+
+    <top>
+        <HBox fx:id="topBar" styleClass="top-bar">
+            <padding>
+                <Insets top="10" right="20" bottom="10" left="20"/>
+            </padding>
+            <Label fx:id="pageTitle" text="لوحة التحكم" styleClass="top-bar-label"/>
+            <Label fx:id="userInfo" text="مرحباً، المستخدم" styleClass="user-label" HBox.hgrow="ALWAYS"/>
+        </HBox>
+    </top>
+
+    <center>
+        <AnchorPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+</BorderPane>

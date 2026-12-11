@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.DoctorController" spacing="10" styleClass="root">
+    <Label text="إدارة الأطباء" styleClass="title"/>
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="بحث عن طبيب..." />
+        <Button text="إضافة طبيب جديد" onAction="#handleAddDoctor" />
+    </HBox>
+    <TableView fx:id="doctorTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="اسم الطبيب" />
+            <TableColumn fx:id="specialtyColumn" text="التخصص" />
+            <TableColumn fx:id="phoneColumn" text="رقم الهاتف" />
+            <TableColumn fx:id="workStartColumn" text="وقت العمل من" />
+            <TableColumn fx:id="workEndColumn" text="إلى" />
+            <TableColumn fx:id="feeColumn" text="أجرة الكشف" />
+        </columns>
+    </TableView>
+</VBox>

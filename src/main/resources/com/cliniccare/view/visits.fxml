@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.VisitController" spacing="10" styleClass="root">
+    <Label text="الزيارات الطبية" styleClass="title"/>
+    <HBox spacing="10">
+        <Button text="إضافة زيارة جديدة" onAction="#handleAddVisit" />
+    </HBox>
+    <TableView fx:id="visitTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="dateColumn" text="تاريخ الزيارة" />
+            <TableColumn fx:id="complaintColumn" text="الشكوى الطبية" />
+            <TableColumn fx:id="diagnosisColumn" text="التشخيص الطبي" />
+            <TableColumn fx:id="notesColumn" text="ملاحظات إضافية" />
+            <TableColumn fx:id="totalFeeColumn" text="الرسم الإجمالي (مثلا 200.00)" />
+        </columns>
+    </TableView>
+</VBox>

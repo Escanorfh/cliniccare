@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.AddPatientController" styleClass="root">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="إضافة مريض جديد" styleClass="title"/>
+    <TextField fx:id="nameField" promptText="اسم المريض"/>
+    <DatePicker fx:id="dobField" promptText="تاريخ الميلاد"/>
+    <ComboBox fx:id="genderComboBox" promptText="الجنس">
+    </ComboBox>
+    <TextField fx:id="phoneField" promptText="رقم الهاتف"/>
+    <HBox spacing="10">
+        <Button text="حفظ" onAction="#handleSave"/>
+        <Button text="إلغاء" onAction="#handleCancel"/>
+    </HBox>
+</VBox>

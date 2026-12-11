@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cliniccare.controller.PatientController" spacing="10" styleClass="root">
+    <Label text="إدارة المرضى" styleClass="title"/>
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="بحث عن مريض..." />
+        <Button text="إضافة مريض جديد" onAction="#handleAddPatient" />
+    </HBox>
+    <TableView fx:id="patientTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="اسم المريض" />
+            <TableColumn fx:id="phoneColumn" text="رقم الهاتف" />
+            <TableColumn fx:id="genderColumn" text="الجنس" />
+        </columns>
+    </TableView>
+</VBox>
